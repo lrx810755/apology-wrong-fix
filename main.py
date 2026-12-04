@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # The one-line apology: 129 characters, within the 1-200 character limit.
+# Verified run: entry.txt is exactly 131 bytes, no trailing newline.
 LINE = 'Sorry — I fixed the wrong bug with total confidence and shipped it. The bug I was supposed to fix has just sent a thank-you note.'
 
 
